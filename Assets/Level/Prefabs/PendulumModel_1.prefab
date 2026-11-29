@@ -25,12 +25,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8699539277744251302}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0069, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.03653458, y: -0.00012084097, z: 0.0000053951007}
+  m_LocalScale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6842225433404866060}
+  m_Father: {fileID: 8759151382252420499}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!96 &7098333385276147986
 TrailRenderer:
@@ -215,20 +215,31 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Taurus.Runtime.Pendulum.PendulumVisualFeedback
   _parentBob: {fileID: 0}
+  _parentGlowAnchor: {fileID: 8663972629445580185}
   _parentBobMeshRenderer: {fileID: 252562121816610870}
   _parentBobRenderer: {fileID: 0}
   _parentIdleEmissionColor: {r: 1.2934737, g: 1.1121168, b: 0.6028075, a: 1}
   _parentFlashEmissionColor: {r: 4.974516, g: 8.250632, b: 0, a: 6}
   _childBob: {fileID: 0}
+  _childGlowAnchor: {fileID: 0}
   _childBobMeshRenderer: {fileID: 0}
   _childBobRenderer: {fileID: 0}
   _childIdleEmissionColor: {r: 0.7490196, g: 0, b: 0, a: 1}
   _childFlashEmissionColor: {r: 653.0414, g: 21.279863, b: 0, a: 6}
   _grandchildBob: {fileID: 0}
+  _grandchildGlowAnchor: {fileID: 0}
   _grandchildBobMeshRenderer: {fileID: 0}
   _grandchildBobRenderer: {fileID: 0}
   _grandchildIdleEmissionColor: {r: 0, g: 0.027168121, b: 0.7490197, a: 1}
   _grandchildFlashEmissionColor: {r: 0, g: 850.62445, b: 1023.9999, a: 6}
+  _pseudoBloomMaterial: {fileID: 2100000, guid: 9a3e5b71c4d842f18b620e4a91f73c2d, type: 2}
+  _usePseudoGlowOnWebGl: 1
+  _previewPseudoGlowInEditor: 0
+  _pseudoBloomIdleScale: 3.8
+  _pseudoBloomFlashScale: 15.5
+  _pseudoLightIdleIntensity: 2.4
+  _pseudoLightFlashIntensity: 18
+  _pseudoLightRange: 10
 --- !u!1001 &4069362517419432357
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -308,7 +319,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7389615759408654249, guid: ece82635e5dc519478c5548f6d3b8e64, type: 3}
+    - targetCorrespondingSourceObject: {fileID: -4469956358265510858, guid: ece82635e5dc519478c5548f6d3b8e64, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8663972629445580185}
     m_AddedComponents: []
@@ -321,11 +332,6 @@ SkinnedMeshRenderer:
 --- !u!4 &4608307061618277966 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ece82635e5dc519478c5548f6d3b8e64, type: 3}
-  m_PrefabInstance: {fileID: 4069362517419432357}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &6842225433404866060 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7389615759408654249, guid: ece82635e5dc519478c5548f6d3b8e64, type: 3}
   m_PrefabInstance: {fileID: 4069362517419432357}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &8759151382252420499 stripped
