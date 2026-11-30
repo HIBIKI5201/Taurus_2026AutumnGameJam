@@ -366,6 +366,13 @@
       },
       "url": "https://packages.unity.com"
     },
+    "com.unityroom.client": {
+      "version": "https://github.com/naichilab/unityroom-client-library.git?path=Assets/unityroom",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "c4dea57e1c27567bac512e090a356b08abf83d0b"
+    },
     "jp.lilxyzw.liltoon": {
       "version": "file:jp.lilxyzw.liltoon",
       "depth": 0,
